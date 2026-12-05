@@ -168,4 +168,4 @@ Tool-specific details: [Claude Code Tips](https://github.com/washu-ent-ai-traini
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Good-practice recommendations; WashU policy and your agreements govern. Read-only; issues and pull requests aren't monitored.</sub></p>
+Good-practice recommendations; WashU policy and your agreements govern. Read-only. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
