@@ -119,6 +119,8 @@ AI models use real computing power and energy. The habits that cut cost also cut
 | **Check every new dependency**: real, maintained, and suitably licensed | Tools can suggest packages that don't exist, and attackers register look-alikes |
 | **Review for security**: input validation, secrets, permissions, injection | Generated code repeats common mistakes |
 | **Keep secrets and regulated data out** of prompts, repositories, and logs | Whatever the tool reads is sent to the model |
+| **Use the minimum data needed** for the task | Less exposure for anything you want to protect, and better answers |
+| **Delete chats and sessions when you're done** | Transcripts keep what the tool read; don't keep them longer than needed |
 | **Treat outside content as untrusted**: cloned repos, web pages, issues | They can contain instructions aimed at the AI |
 | **Be transparent** about AI assistance where your team, course, publisher, or sponsor expects it | Norms and policies differ by context |
 | **Respect licenses and attribution** | Don't paste in code you don't have the right to use |
@@ -161,6 +163,7 @@ Tool-specific details: [Claude Code Tips](https://github.com/washu-ent-ai-traini
 - [ ] Tests and linters pass
 - [ ] New dependencies checked
 - [ ] No secrets or regulated data added
+- [ ] Old chats and sessions deleted
 
 ---
 
